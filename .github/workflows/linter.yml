@@ -16,7 +16,7 @@ jobs:
           fetch-depth: 0 # Noodzakelijk om de complete Git-historie te laden voor changed files
 
       - name: Set up Python environment
-        uses: actions/setup-python@v6
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
